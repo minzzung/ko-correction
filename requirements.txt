@@ -1,0 +1,4 @@
+py-hanspell
+pykospacing
+pandas
+regex

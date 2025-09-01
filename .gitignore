@@ -1,0 +1,39 @@
+# Python 가상환경
+.venv/
+venv/
+ENV/
+env/
+
+# Python 캐시/빌드 파일
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+dist/
+build/
+
+# 환경 설정 파일
+.env
+.env.*
+!*.env.example
+
+# VSCode 설정
+.vscode/
+*.code-workspace
+
+# OS 임시파일
+.DS_Store
+Thumbs.db
+
+# 로그/결과 디렉토리
+*.log
+results_whisper_eval/
+outputs*/
+dataset/__pycache__/
+
+# 배치/스크립트 실행 결과
+*.bat~
+*.sh~
